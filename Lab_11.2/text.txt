@@ -1,0 +1,8 @@
+Laboratory work number 9.
+Simple test: 123
+Year check: 2024 and 2025.
+This line has no digits.
+Here is the winner sequence: 1234567890
+Short check: 55
+Complex: a1b22c333d
+End of file check 9999.
