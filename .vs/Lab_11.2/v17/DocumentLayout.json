@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Student\\Lab11\\Lab_11.2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8EE91AEF-D657-E4C0-ABDD-775BE2376568}|UnitTest11.2\\UnitTest11.2.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab11\\Lab_11.2\\UnitTest11.2\\UnitTest11.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8EE91AEF-D657-E4C0-ABDD-775BE2376568}|UnitTest11.2\\UnitTest11.2.vcxproj|solutionrelative:UnitTest11.2\\UnitTest11.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5AE1BE84-898F-4DC1-B253-F0CC3494E505}|Lab_11.2\\Lab_11.2.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab11\\Lab_11.2\\Lab_11.2\\Lab_11.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{5AE1BE84-898F-4DC1-B253-F0CC3494E505}|Lab_11.2\\Lab_11.2.vcxproj|solutionrelative:Lab_11.2\\Lab_11.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -14,15 +18,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest11.2.cpp",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab11\\Lab_11.2\\UnitTest11.2\\UnitTest11.2.cpp",
+              "RelativeDocumentMoniker": "UnitTest11.2\\UnitTest11.2.cpp",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Student\\Lab11\\Lab_11.2\\UnitTest11.2\\UnitTest11.2.cpp",
+              "RelativeToolTip": "UnitTest11.2\\UnitTest11.2.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-29T20:00:12.964Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Lab_11.2.cpp",
               "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab11\\Lab_11.2\\Lab_11.2\\Lab_11.2.cpp",
               "RelativeDocumentMoniker": "Lab_11.2\\Lab_11.2.cpp",
